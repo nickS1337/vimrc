@@ -31,6 +31,9 @@ call plug#begin()
 
 call plug#end()
 
+"enable mouse support, click to select
+set mouse=a
+
 "use wildmode, for autocomplete when typing a command
 "see https://vi.stackexchange.com/questions/11411/is-there-a-version-of-vim-or-plugin-with-a-command-mode-auto-completion
 set wildmenu
